@@ -10,16 +10,24 @@ There is really no difference between the two hosts when just consuming the pack
 This package is available in a Personal Package Archive (PPA). If you add this PPA to your software sources then you can easily install, update and remove the package.
 
 To view the details of this PPA please follow the link below:-
-* 	https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils
+* https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils
 
 To add this PPA to your system please type the following:-
-* 	sudo apt-get install software-properties-common
-* 	sudo add-apt-repository ppa:m-grant-prg/utils
-*  	sudo apt-get update
+* sudo apt-get install software-properties-common
+* sudo add-apt-repository ppa:m-grant-prg/utils
+* sudo apt-get update
 
 To install this script on your system for use please type the following:-
-*  	sudo apt-get update
-*  	sudo apt-get install <PACKAGE_NAME>
+* sudo apt-get update
+* sudo apt-get install txt2manwrap
 
 To uninstall this package at any time please type:-
-* 	sudo apt-get remove <PACKAGE_NAME>
+* sudo apt-get remove txt2manwrap
+
+## Installing from the OpenSUSE Build Service Repository
+* Please follow the the following link
+
+	https://software.opensuse.org//download.html?project=home%3Am-grant-prg&package=txt2manwrap
+* Select 'Ubuntu'
+* Select 'Add repository and install manually'
+* Follow the instructions given.
