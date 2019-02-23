@@ -1,4 +1,4 @@
-# AutoTools (configure and make) Installation
+# configure and make Installation
 
 a) ... Download either the source or distribution tarball (the .tar.gz file)
 	from:-
