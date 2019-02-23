@@ -1,28 +1,12 @@
 # txt2man Wrapper Script
-
---------
-Contents
-========
-
-1 ... Project Description
-
-2 ... AutoTools (configure and make) Installation
-
-3 ... Ubuntu Installation
-
-4 ... Debian and Raspbian Installation
+Please navigate the wiki via the Page List to the right.
 
 
-
--------------------------
-1 ... Project Description
-=========================
-
+## Project Description
 This AutoTools project produces a wrapper for txt2man to perform some string
 manipulation not possible in Makefile.am on parameters to be passed to txt2man.
 
-Example
--------
+### Example
 For example, ignoring subsequent parameters, a Makefile might invoke txt2manwrap
 with the makefile target which would become txt2manwrap -t mget.1 which
 txt2manwrap would convert to txt2man -t mget stripping the final '.*'.
