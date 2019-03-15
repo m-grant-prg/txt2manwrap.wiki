@@ -7,4 +7,4 @@ Packages for distributions other than Debian, Raspbian and Ubuntu can only be fo
 	https://software.opensuse.org//download.html?project=home%3Am-grant-prg&package=txt2manwrap
 * Select the distribution of interest.
 * Select 'Add repository and install manually'
-* Follow the instructions given choosing between Debian and Raspbian.
+* Follow the instructions given for your chosen distribution.
