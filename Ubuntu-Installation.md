@@ -1,9 +1,4 @@
-This script is available as an Ubuntu package.
-It is hosted in 2 places; LaunchPad and the OpenSUSE Build Service (OBS). Both hosts should contain up-to-date packages for all currently maintained versions of Ubuntu. The only differences between the two is that LaunchPad is the development focus for the packaging source of this package for all Debian-based distributions supported, and OBS has packages in repositories for many other distributions.
-There is really no difference between the two hosts when just consuming the package, but to aid a choice, a rule of thumb could be:-
-* If you only use Ubuntu then use the LaunchPad repository.
-* If you use multiple distributions choose the OBS repository.
-
+This script is available as an Ubuntu package. It is hosted on LaunchPad.
 # Installing from LaunchPad Personal Package Archive (PPA) (Repository)
 This package is available in a Personal Package Archive (PPA). If you add this PPA to your software sources then you can easily install, update and remove the package.
 
@@ -21,11 +16,3 @@ To install this script on your system for use please type the following:-
 
 To uninstall this package at any time please type:-
 * sudo apt-get remove txt2manwrap
-
-# Installing from the OpenSUSE Build Service Repository
-* Please follow the the following link
-
-	https://software.opensuse.org//download.html?project=home%3Am-grant-prg&package=txt2manwrap
-* Select 'Ubuntu'
-* Select 'Add repository and install manually'
-* Follow the instructions given.
