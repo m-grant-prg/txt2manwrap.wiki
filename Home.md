@@ -20,3 +20,8 @@ In the Makefile.am
 	mget.1: $(srcdir)/mget.1.man.in
 
 Would produce a man page titled mget, not mget.1.
+
+Blog
+----
+Occasionally useful blogs about my projects and development and packaging environments can be found at:
+https://swbitsnpieces.blogspot.com
