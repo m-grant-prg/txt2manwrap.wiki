@@ -24,4 +24,4 @@ Would produce a man page titled mget, not mget.1.
 Blog
 ----
 Occasionally useful blogs about my projects and development and packaging environments can be found at:
-https://swbitsnpieces.blogspot.com
+[https://techmiscellany.tech.blog/](https://techmiscellany.tech.blog/)
